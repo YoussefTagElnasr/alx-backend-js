@@ -1,0 +1,20 @@
+{
+  "name": "ts-webpack-students",
+  "version": "1.0.0",
+  "description": "Minimal TypeScript + Webpack setup to run DOM code",
+  "main": "dist/bundle.js",
+  "scripts": {
+    "build": "webpack",
+    "start": "webpack serve"
+  },
+  "author": "You",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.1.6",
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1",
+    "ts-loader": "^9.4.5",
+    "html-webpack-plugin": "^5.5.3"
+  }
+}
